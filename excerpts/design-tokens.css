@@ -1,0 +1,45 @@
+/* Excerpt from UniFind (private repository), shared for portfolio review.
+   © 2026 Kudos Etim. All rights reserved. First part of the dark theme only. */
+
+/* UniFind v2 — generated from tokens.json */
+:root, [data-theme="dark"] {
+  --lime: #b4f06a; /* Brand lime — the one bright "go" accent. Fill only (nav active pill, welcome glow, you-are-here halo on dark map). Never text on light grounds. */
+  --forest: #0f241a; /* Brand deep forest green. Welcome hero ground and the cover; fixed in both themes. */
+  --charcoal: #0b100e; /* Brand near-black charcoal. Welcome hero ground, light-mode pill nav; fixed in both themes. */
+  --on-lime: #0b1a10; /* Text and icons on a lime fill (nav active tab, lime chips). 13:1 on lime. */
+  --bg: #0b100e; /* App ground behind everything that is not the map (Ask, Schedule, Profile). */
+  --surface: #121916; /* Sheets, solid cards, list backgrounds. */
+  --surface-raised: #1a231f; /* Cards on a surface, inputs, menus. */
+  --surface-sunken: #0e1412; /* Inset wells: segmented-control track, input fill on surface, skeletons. */
+  --surface-forest: #10261b; /* Green-tinted panels: Next Class card, event countdown strip, "You are here" card, initials avatar. */
+  --line: #26322c; /* Hairline dividers between rows and around cards. Decorative only. */
+  --line-strong: #6d7c75; /* Borders that identify a control (inputs, secondary button, toggle track, Walk/Drive buttons, upload dropzone, the dashed Community report outline). 3:1+ on surface, surface-raised and bg. */
+  --ink: #eef4f0; /* Primary text and icons on bg, surface, surface-raised, surface-forest and glass. Also the fill of the "Ad" and "Sponsored" tags (text ink-inverse). */
+  --ink-muted: #a9b8b0; /* Secondary text: metadata under a title, descriptions of secondary weight, placeholders. 4.5:1+ on bg, surface, surface-raised, surface-forest and glass. Level 2 of the text hierarchy. */
+  --ink-subtle: #8e9d96; /* Tertiary text: card eyebrows, units ("min"), day headers, timestamps. One step quieter than ink-muted; 4.5:1+ on bg, surface, surface-raised, surface-forest and glass-strong. Not on thin glass — use ink-muted there. */
+  --ink-inverse: #0e1311; /* Text on an ink fill (tooltip, toast). */
+  --go: #b4f06a; /* "This is where to go": route line, destination, primary button fill, active states, walk and drive times, and the two verified trust badges. As text: on bg, surface, surface-raised, surface-forest, go-soft. */
+  --on-go: #0b1a10; /* Text and icons on a go fill (primary button label). */
+  --go-soft: #1c3317; /* Tinted background behind go text: selected chip, selected row, active segment, chosen Walk/Drive mode, role-holder trust badges. */
+  --go-halo: rgba(180, 240, 106, 0.22); /* Soft go tint: the glow ring on the live dot and the next step in a route timeline. Fill only. */
+  --you: #5aa8ff; /* The you-are-here pointer on the map: a solid blue disc with a heading arrow. Blue so it never reads as the destination (lime) or the route (go). Marker fill only, not text. */
+  --on-you: #04192e; /* Heading arrow on the you fill. */
+  --you-halo: rgba(90, 168, 255, 0.22); /* Accuracy circle around the you-are-here pointer. Fill only. */
+  --info: #8fcaff; /* Start-point marker, informational banners, the "Recently updated" label, Scheduled status; as text on surfaces and info-soft. */
+  --info-soft: #14273a; /* Background behind info text. */
+  --warn: #f4c55a; /* Changes and cautions: venue or time changed, the urgent notice, Starts soon, In review, offline, the long-walk hint icon; on surfaces and warn-soft. */
+  --warn-soft: #33270c; /* Background behind warn text (offline banner). */
+  --danger: #ff9384; /* Errors, "Cancelled" and "Rejected" status, destructive actions; on surfaces and danger-soft. Always paired with an icon or word. */
+  --danger-soft: #3a1712; /* Background behind danger text. */
+  --glass: rgba(18, 25, 22, 0.80); /* Frosted-glass fill for floating cards and chips over the map. Always with glass-line and the glass-blur token; falls back to glass-solid where blur is off. */
+  --glass-strong: rgba(18, 25, 22, 0.92); /* Denser glass for the search bar and bottom sheet: text sits on it for longer. */
+  --glass-solid: #141c18; /* Lite-mode / no-blur fallback for every glass surface. */
+  --glass-line: rgba(255, 255, 255, 0.10); /* 1px edge on glass so it separates from the map. */
+  --scrim: rgba(0, 0, 0, 0.55); /* Dims the map behind a full sheet or the search overlay. */
+  --nav-bg: rgba(26, 35, 31, 0.94); /* Pill nav fill. Dark pill in both themes (ref 6), glass-tinted in dark. */
+  --nav-ink: #c9d6cf; /* Inactive nav icon and label on nav-bg. 7:1+. */
+  --nav-line: rgba(255, 255, 255, 0.10); /* Edge on the pill nav. */
+  --map-ground: #20251f; /* Campus ground inside the ring road — bare earth and paving, like satellite imagery. Relief texture sits on top. */
+  --map-veg: #26391f; /* Vegetation: bush around campus and lawns inside it. Textured with map-veg-deep and map-veg-light, edges feathered. */
+  /* … map, route and component tokens continue … */
+}
